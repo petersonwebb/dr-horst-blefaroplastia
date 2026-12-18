@@ -31,6 +31,8 @@ export async function createEye(canvas, { lowPower = false, url = './eye.glb', o
 
   const loader = new GLTFLoader(); loader.setMeshoptDecoder(MeshoptDecoder);
   onProgress && onProgress(.3);
+  // textura leve começa a baixar junto com a malha (antes era em sequência)
+  const texP = new THREE.TextureLoader().loadAsync('./eye-tex-2k.webp');
   const b64 = (await import('./eye-model.js')).default; onProgress && onProgress(.7);
   const bin = Uint8Array.from(atob(b64), c => c.charCodeAt(0)).buffer;
   const gltf = await loader.parseAsync(bin, ''); onProgress && onProgress(1);
@@ -40,9 +42,10 @@ export async function createEye(canvas, { lowPower = false, url = './eye.glb', o
     map: null, side: THREE.DoubleSide, color: 0xf6efea, vertexColors: true, transparent: true, depthWrite: true,
     roughness: .62, sheen: .35, sheenRoughness: .7, sheenColor: new THREE.Color(0xffc9b5), clearcoat: .08, clearcoatRoughness: .6,
   });
-  const tex = await new THREE.TextureLoader().loadAsync(lowPower ? './eye-tex-2k.webp' : './eye-tex.webp');
-  tex.flipY = false; tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = renderer.capabilities.getMaxAnisotropy();
-  mesh.material.map = tex; mesh.material.needsUpdate = true;
+  const prep = t => { t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t; };
+  mesh.material.map = prep(await texP); mesh.material.needsUpdate = true;
+  // no desktop, a textura 4K entra depois, sem segurar a primeira imagem
+  if (!lowPower) new THREE.TextureLoader().loadAsync('./eye-tex.webp').then(t => { const o = mesh.material.map; mesh.material.map = prep(t); o.dispose(); }).catch(() => {});
   pivot.add(gltf.scene);
   const box = new THREE.Box3().setFromObject(gltf.scene), bc = box.getCenter(new THREE.Vector3()), bs = box.getSize(new THREE.Vector3());
 
@@ -102,6 +105,7 @@ export async function createEye(canvas, { lowPower = false, url = './eye.glb', o
     pivot.rotation.set(cur.pitch, cur.yaw, 0);
     camera.position.set(cur.tx, cur.ty, cur.dist); camera.lookAt(cur.tx, cur.ty, 0);
   }
+  renderer.compile(scene, camera); // prepara os shaders antes da seção aparecer
   return {
     resize, render(dt) { update(dt); renderer.render(scene, camera); },
     setProgress: v => { st.tp = clamp(v); }, setGaze: (x, y) => { st.tgx = x; st.tgy = y; },

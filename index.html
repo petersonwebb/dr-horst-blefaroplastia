@@ -2,302 +2,341 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dr. Horst Naconecy · Blefaroplastia</title>
-<meta name="claude:search" content="Landing page de um médico oftalmologista para blefaroplastia e cirurgia das pálpebras. Um olho anatômico em 3D abre suas camadas conforme a rolagem, seguido de seções sobre sinais, procedimento, médico, etapas, investimento e perguntas frequentes. Visual clean em branco, cinza e verde, com botões que levam ao WhatsApp.">
-<meta name="description" content="Blefaroplastia e cirurgia das pálpebras com médico oftalmologista em São Bernardo do Campo. Avaliação individual, resultado natural e acompanhamento do início ao pós-operatório.">
+<meta name="claude:search" content="Landing page de alta conversão de um médico oftalmologista para blefaroplastia e cirurgia das pálpebras. Abertura com chamada para o WhatsApp, selos de autoridade, sinais, um olho 3D que mostra a marcação da cirurgia ao rolar, investimento, etapas e perguntas frequentes. Visual clean em branco, cinza e verde.">
+<meta name="description" content="Blefaroplastia com médico oftalmologista em São Bernardo do Campo. Avaliação individual, resultado natural e acompanhamento do início ao pós-operatório. Agende pelo WhatsApp.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="dr-horst-hero.webp">
 <style>
-:root{color-scheme:light;--bg:#fff;--soft:#f3f5f3;--ink:#13201b;--mute:#56625d;--line:#e0e5e2;--green:#1d4a3e;--deep:#0f2a23;--sage:#a8c8b7;--mint:#d9eae1;--wa:#1f9d55}
+:root{color-scheme:light;--bg:#fff;--soft:#f3f5f3;--ink:#13201b;--mute:#55615c;--line:#e0e5e2;--green:#1d4a3e;--deep:#0f2a23;--sage:#a8c8b7;--mint:#d9eae1;--wa:#1f9d55;--wa-d:#178246;--top:72px}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:110px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:calc(var(--top) + 12px);-webkit-text-size-adjust:100%}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Geist,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.025em;line-height:1.08}
-h2{font-size:clamp(32px,4.2vw,52px);font-weight:300}
+h2{font-size:clamp(30px,3.8vw,48px);font-weight:300}
 h3{font-size:20px;font-weight:500;letter-spacing:-.01em;line-height:1.3}
 p{margin:0}a{color:inherit}
-.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
-.sec{padding:clamp(80px,11vw,150px) 0}
-.eyebrow{font-size:14px;color:var(--green);font-weight:500;display:flex;align-items:center;gap:10px;margin-bottom:22px}
-.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
-.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:60ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:500 16px/1.2 Geist,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;text-align:center}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
+.sec{padding:clamp(72px,9vw,120px) 0}
+.eyebrow{font-size:14px;color:var(--green);font-weight:500;margin-bottom:16px}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--mute);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 28px;border-radius:999px;font:600 16px/1.2 Geist,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;text-align:center}
 .btn:hover{transform:translateY(-1px)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:3px}
-.btn.pri{background:var(--green);color:#fff;box-shadow:0 10px 30px -12px rgba(29,74,62,.6)}.btn.pri:hover{background:#163b31}
-.btn.ghost{border-color:#c5d0cb;color:var(--ink);background:rgba(255,255,255,.6)}
-.btn.light{background:#fff;color:var(--deep)}
+.btn.wa{background:#10241e;color:#fff;padding:0 26px 0 7px;box-shadow:0 14px 30px -14px rgba(16,36,30,.8)}.btn.wa:hover{background:#0a1a15}
+.btn .ic{width:42px;height:42px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;flex:none}
+.btn.wa.inv{background:#fff;color:var(--deep)}.btn.wa.inv:hover{background:#eef3f0}
+.btn.ghost{border-color:#c5d0cb;color:var(--ink);background:#fff}
 .btn svg{flex:none}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:36px}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
+@media(max-width:700px){.cta .btn{width:100%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<style>.preview{position:fixed;inset:0 0 auto;z-index:25;height:28px;display:flex;align-items:center;justify-content:center;padding:0 12px;background:#0f2a23;color:#d9eae1;font-size:12.5px;text-align:center;line-height:1.2}#top.top{top:28px}.hero{margin-top:28px}@media(max-width:520px){.preview{font-size:11px}.preview .x{display:none}}</style>
 </head>
 <body>
+<div class="preview" role="note">Versão de apresentação para aprovação<span class="x">&nbsp;· conteúdo e dados ainda em construção</span></div>
 
 <style>
-.preview{position:fixed;inset:0 0 auto;z-index:25;height:30px;display:flex;align-items:center;justify-content:center;padding:0 12px;background:#0f2a23;color:#d9eae1;font-size:12.5px;text-align:center;line-height:1.2}
-.top{position:fixed;inset:30px 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
-.top.solid{background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:76px}
-.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.2}
-.brand b{font-weight:500;font-size:18px;letter-spacing:-.01em}.brand span{font-size:13px;color:var(--mute)}
-.top nav{display:flex;gap:30px;font-size:15px}.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--ink)}
-.top .btn{min-height:46px;padding:0 20px;font-size:15px}
-@media(max-width:960px){.top nav{display:none}}
-@media(max-width:520px){.top .btn{display:none}.preview{font-size:11px;height:34px}.top{top:34px}}
+.top{position:fixed;inset:0 0 auto;z-index:20;color:var(--ink);transition:background .3s,color .3s,box-shadow .3s}
+.top.solid{background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--top)}
+.brand{text-decoration:none;display:flex;align-items:center;gap:12px;line-height:1.15}
+.brand .mk{width:40px;height:40px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;flex:none;opacity:.9}
+.brand b{font-weight:600;font-size:17px;letter-spacing:-.01em;display:block}.brand span{font-size:12.5px;opacity:.75}
+.top .btn{min-height:46px;font-size:14.5px;padding-right:18px}.top .btn .ic{width:34px;height:34px}
+@media(max-width:560px){.top .btn .t{display:none}.top .btn{padding:0 6px}.brand .mk{display:none}}
 </style>
-<div class="preview" role="note">Versão de apresentação para aprovação · conteúdo, fotos e dados ainda em construção</div>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="brand" href="#inicio"><b>Dr. Horst Naconecy</b><span>Oftalmologia · Cirurgia das pálpebras</span></a>
-    <nav aria-label="Seções"><a href="#procedimento">Blefaroplastia</a><a href="#sobre">Sobre</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a></nav>
-    <a class="btn pri wa" href="#">Agendar avaliação</a>
+    <a class="brand" href="#inicio"><span class="mk" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><span><b>Dr. Horst Naconecy</b><span>Médico oftalmologista · CRM-SP 202529</span></span></a>
+    <a class="btn wa" data-wa href="#" aria-label="Agendar avaliação pelo WhatsApp"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i><span class="t">Agendar avaliação</span></a>
   </div>
 </header>
 
 <style>
-.ana{position:relative;height:360vh;background:radial-gradient(70% 60% at 68% 42%,#fff 0,#f1f4f2 55%,#e6ece9 100%)}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1.2s}
-.stage.ready canvas{opacity:1}
-.hero{position:absolute;inset:0;display:flex;align-items:center;pointer-events:none}
-.hero .wrap{width:100%}
-.hero-in{max-width:min(560px,46vw);pointer-events:auto;will-change:opacity,transform}
-.seal{display:inline-flex;flex-wrap:wrap;gap:6px 12px;font-size:13px;color:var(--green);font-weight:500;padding:8px 14px;border:1px solid #cfdcd5;border-radius:999px;background:rgba(255,255,255,.7);margin-bottom:26px}
-.hero h1{font-size:clamp(38px,4.6vw,64px);font-weight:300;letter-spacing:-.035em;line-height:1.04}
-.hero .lead{margin:24px 0 32px}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
-.perks{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:26px;font-size:14px;color:var(--mute)}
-.perks span{display:inline-flex;align-items:center;gap:8px}.perks span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sage)}
-.cap{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;align-items:center;pointer-events:none}
-.cap .wrap{width:100%}
-.cap-in{max-width:min(470px,40vw);opacity:0;will-change:opacity,transform,filter;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:30px 32px;border-radius:16px;box-shadow:0 24px 60px -30px rgba(15,42,35,.35)}
-.cap .k{font-size:14px;color:var(--green);font-weight:500;margin-bottom:14px;display:flex;gap:10px;align-items:center}
-.cap .k i{font-style:normal;width:26px;height:26px;border-radius:50%;border:1px solid #b9cdc3;display:grid;place-items:center;font-size:12px}
-.cap h2{font-size:clamp(28px,3.2vw,42px)}
-.cap p{margin-top:16px;color:var(--mute)}
-.credit{position:absolute;left:clamp(20px,4vw,48px);bottom:18px;margin:0;font-size:12px;color:var(--mute)}.credit a{color:inherit}
-.load{position:absolute;right:8%;top:50%;width:120px;height:2px;background:var(--line);overflow:hidden}.load i{display:block;height:100%;width:0;background:var(--green);transition:width .3s}.ready .load{opacity:0;transition:opacity .6s}
-.cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:13px;color:var(--mute);display:flex;flex-direction:column;align-items:center;gap:10px}
-.cue::after{content:"";width:1px;height:38px;background:linear-gradient(var(--green),transparent);animation:cue 2s infinite}
-@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-.fallback{display:none;position:absolute;right:6%;top:50%;width:44%;transform:translateY(-50%)}
-.no3d .fallback{display:block}
-@media(max-width:820px){
-  .hero{align-items:flex-end;padding-bottom:22px}
-  .hero-in,.cap-in{max-width:100%}
-  .hero h1{font-size:clamp(29px,8vw,40px)}
-  .hero .lead{font-size:15px;line-height:1.5;margin:12px 0 18px}
-  .seal{font-size:11.5px;margin-bottom:14px;padding:6px 12px}
-  .perks{display:none}
-  .ctas{gap:10px}.ctas .btn{flex:1 1 100%;min-height:50px}
-  .cap{align-items:flex-start;padding-top:100px}
-  .cap p{font-size:16px}
-  .cap-in{padding:20px 20px;border-radius:14px}
-  .fallback{left:10%;right:10%;width:auto;top:auto;bottom:6%;transform:none}
-  .cue{display:none}
-  .load{left:50%;right:auto;top:28%;transform:translateX(-50%)}
-  .credit{bottom:10px;font-size:11px;right:80px}
+.hero{position:relative;overflow:hidden;color:var(--ink);background:radial-gradient(60% 70% at 88% 30%,rgba(168,200,183,.32),transparent 70%),linear-gradient(180deg,#f7f5f0 0,#f1efe9 100%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--line)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4vw,64px);align-items:center;min-height:min(780px,100svh);padding-top:calc(var(--top) + 28px);padding-bottom:clamp(36px,5vw,64px)}
+.htags{display:inline-flex;flex-wrap:wrap;gap:4px 10px;font-size:13px;font-weight:500;padding:7px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--green);margin-bottom:24px}
+.htags span+span::before{content:"|";margin-right:10px;opacity:.35}
+.hero h1{font-size:clamp(38px,4.8vw,64px);font-weight:500;letter-spacing:-.035em;line-height:1.03}
+.hero .lead{color:var(--mute);margin-top:22px;max-width:54ch}
+.ok-line{display:flex;align-items:center;gap:8px;margin-top:18px;font-size:14px;color:var(--mute)}
+.ok-line svg{flex:none;color:var(--wa)}
+.hero-ph{position:relative;justify-self:center;width:100%;max-width:min(500px,calc((100svh - var(--top) - 70px) * .8))}
+.hero-ph .fr{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -40px rgba(16,36,30,.45),0 0 0 1px rgba(16,36,30,.06)}
+.hero-ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.hero-ph::before{content:"";position:absolute;inset:-18px -18px 18px 18px;border-radius:34px;border:1px solid rgba(31,90,72,.18);pointer-events:none}
+.price-chip{position:absolute;left:-28px;bottom:12%;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px -18px rgba(16,36,30,.4);display:flex;gap:12px;align-items:center;font-size:13px;line-height:1.35}
+.price-chip b{display:block;font-size:16px;font-weight:600}
+.price-chip span{color:var(--mute)}
+.price-chip i{flex:none;width:36px;height:36px;border-radius:50%;background:var(--mint);display:grid;place-items:center;color:var(--green);font-style:normal;font-weight:600}
+.crm-chip{position:absolute;right:16px;top:16px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:500;color:var(--ink);display:flex;align-items:center;gap:7px}
+.crm-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--wa)}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:calc(var(--top) + 18px);gap:30px}
+  .hero h1{font-size:clamp(31px,8.4vw,44px)}
+  .hero .lead{font-size:16px;margin-top:16px}
+  .htags{font-size:12px;margin-bottom:16px}.htags span:nth-child(3){display:none}
+  .hero-ph{max-width:420px;margin-right:12px}
+  .hero-ph::before{inset:-12px -12px 12px 12px;border-radius:30px}
+  .price-chip{left:-8px;bottom:8%;padding:10px 12px}.price-chip b{font-size:14.5px}
 }
-@media(max-width:820px) and (max-height:740px){.hero .lead{font-size:14px;margin:8px 0 14px}.hero h1{font-size:27px}}
+@media (max-height:800px) and (min-width:901px){.hero .wrap{min-height:100svh;padding-top:calc(var(--top) + 16px);padding-bottom:28px}.hero h1{font-size:clamp(32px,3.5vw,48px)}.hero .lead{font-size:16px;margin-top:14px}.htags{margin-bottom:14px}.hero .cta{margin-top:22px}}
 </style>
-<section class="ana" id="inicio" aria-label="Abertura">
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-txt">
+      <div class="htags"><span>Oftalmologia</span><span>Blefaroplastia</span><span>Cirurgia das pálpebras</span></div>
+      <h1 id="h1">Um olhar mais descansado, com a segurança de quem cuida dos seus olhos.</h1>
+      <p class="lead">Blefaroplastia e cirurgia das pálpebras feitas por médico oftalmologista, com avaliação individual, resultado natural e acompanhamento direto do início ao pós-operatório. Atendimento em São Bernardo do Campo, para todo o ABC e São Paulo.</p>
+      <div class="cta" id="heroCta">
+        <a class="btn wa" data-wa href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Agendar minha avaliação</a>
+      </div>
+      <p class="ok-line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Atendimento particular · Avaliação com o próprio médico · Condições acessíveis</p>
+    </div>
+    <div class="hero-ph">
+      <div class="fr"><img src="dr-horst-hero.webp" alt="Dr. Horst Naconecy, médico oftalmologista, em seu consultório" width="1122" height="1402" fetchpriority="high"><span class="crm-chip">Médico oftalmologista · CRM-SP 202529</span></div>
+      <div class="price-chip"><i>R$</i><div><b>A partir de R$ 3.000</b><span>Blefaroplastia superior</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.trust{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
+.trust .wrap > div{padding:22px 20px;display:flex;gap:12px;align-items:center;font-size:14.5px;line-height:1.35;border-left:1px solid var(--line)}
+.trust .wrap > div:first-child{border-left:0;padding-left:0}
+.trust svg{flex:none;color:var(--green)}
+.trust b{display:block;font-weight:600}
+.trust span{color:var(--mute);font-size:13px}
+@media(max-width:900px){.trust .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.trust .wrap > div{padding:16px 12px;border-left:0}.trust .wrap > div:nth-child(odd){padding-left:0}.trust .wrap > div:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+<section class="trust" aria-label="Diferenciais">
+  <div class="wrap">
+    <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><p><b>Médico oftalmologista</b><span>CRM-SP 202529</span></p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10v5c3 2.5 9 2.5 12 0v-5"/></svg><p><b>Fellowship em Pálpebras</b><span>Plástica Ocular</span></p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><p><b>Bascom Palmer Eye Institute</b><span>Aperfeiçoamento nos EUA</span></p></div>
+    <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><p><b>São Bernardo do Campo</b><span>Para todo o ABC e São Paulo</span></p></div>
+  </div>
+</section>
+
+<style>
+.benef .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(36px,6vw,80px);align-items:start}
+.kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:18px;display:flex;gap:10px;align-items:center}
+.kicker::before{content:"";width:26px;height:1px;background:currentColor}
+.benef h2 em,.pains h2 em{font-style:normal;color:var(--green)}
+.benef .body{margin-top:22px;padding-left:20px;border-left:2px solid var(--mint);display:grid;gap:14px;color:var(--mute)}
+.benef .shot{margin-top:28px;border-radius:12px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(15,42,35,.45)}
+.benef .shot img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.bgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bgrid div{border:1px solid var(--line);border-radius:12px;padding:22px;background:#fff;transition:transform .3s,box-shadow .3s}
+.bgrid div:hover{transform:translateY(-3px);box-shadow:0 20px 40px -28px rgba(15,42,35,.4)}
+.bgrid svg{color:var(--green);margin-bottom:12px}
+.bgrid h3{font-size:16.5px}
+.bgrid p{color:var(--mute);font-size:14.5px;margin-top:6px}
+.center{display:flex;justify-content:center;margin-top:44px}
+@media(max-width:900px){.benef .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+.pains{background:var(--soft)}
+.pains .head{text-align:center;max-width:760px;margin:0 auto}
+.pains .head p{color:var(--mute);margin-top:14px}
+.qgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.q{background:#fff;border-radius:14px;padding:24px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.q blockquote{margin:0;font-size:17.5px;line-height:1.45;color:var(--ink);position:relative;padding-left:22px}
+.q blockquote::before{content:"“";position:absolute;left:0;top:-6px;font-size:34px;color:var(--sage);line-height:1}
+.q p{font-size:14.5px;color:var(--mute);display:flex;gap:8px;padding-top:14px;border-top:1px solid var(--line)}
+.q p svg{flex:none;margin-top:3px;color:var(--wa)}
+@media(max-width:900px){.qgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec benef" aria-labelledby="ben-t">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="kicker">Blefaroplastia · cirurgia palpebral</div>
+      <h2 id="ben-t">Cirurgia das pálpebras para um olhar <em>mais leve e natural</em>.</h2>
+      <div class="body">
+        <p>A blefaroplastia remove o excesso de pele e trata as bolsas das pálpebras com incisões discretas, posicionadas nas linhas naturais do olho.</p>
+        <p>O objetivo não é mudar quem você é, e sim devolver ao seu olhar a leveza que ele já teve.</p>
+      </div>
+      <div class="shot"><img src="marcacao.webp" alt="Escaneamento 3D da região dos olhos com as linhas de incisão marcadas nas dobras naturais" width="900" height="600"></div>
+    </div>
+    <div class="bgrid reveal">
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><h3>Olhar mais leve e descansado</h3><p>Trata o excesso de pele que pesa sobre os olhos e as bolsas que deixam o olhar cansado.</p></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 15c4-5 12-5 16 0"/><path d="M8 13.5l-1 2M12 12.5v2.2M16 13.5l1 2"/></svg><h3>Incisões discretas</h3><p>Posicionadas nas dobras naturais das pálpebras, ficam discretas com o tempo.</p></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><h3>Resultado natural</h3><p>O planejamento preserva as características do seu rosto: um olhar mais descansado, não um rosto diferente.</p></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Feita por oftalmologista</h3><p>Quem opera conhece também a função das pálpebras: proteção, lágrima e conforto da visão.</p></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 11h6M9 15h4"/><rect x="5" y="3" width="14" height="18" rx="2"/></svg><h3>Avaliação individual</h3><p>A técnica, ou a associação de técnicas, é indicada para o seu caso na consulta.</p></div>
+      <div><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Acompanhamento próximo</h3><p>O mesmo médico na avaliação, na cirurgia e em cada retorno até a recuperação.</p></div>
+    </div>
+  </div>
+  <div class="center reveal"><a class="btn wa" data-wa="mim" href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Quero saber se é para mim</a></div>
+</section>
+
+<section class="sec pains" aria-labelledby="dores-t">
+  <div class="wrap">
+    <div class="head reveal">
+      <h2 id="dores-t">Você se <em>reconhece</em> em algum destes?</h2>
+      <p>Com o tempo, a pele das pálpebras perde firmeza e as bolsas ficam mais evidentes. Esses sinais têm causa anatômica e podem ser tratados.</p>
+    </div>
+    <div class="qgrid">
+      <div class="q reveal"><blockquote>Minhas pálpebras parecem pesadas, como se estivessem caindo sobre os olhos.</blockquote><p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>O excesso de pele nas pálpebras superiores é tratado pela blefaroplastia superior.</p></div>
+      <div class="q reveal"><blockquote>Durmo bem, mas todo mundo diz que eu pareço cansado.</blockquote><p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>A aparência de cansaço vem da estrutura das pálpebras, não da falta de descanso.</p></div>
+      <div class="q reveal"><blockquote>Já tentei cremes, e as bolsas embaixo dos olhos não saem.</blockquote><p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>As bolsas têm causa anatômica, por isso não melhoram com descanso ou cremes.</p></div>
+      <div class="q reveal"><blockquote>Minha maquiagem borra ou some na dobra da pálpebra.</blockquote><p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>É um dos sinais de excesso de pele avaliados na consulta.</p></div>
+      <div class="q reveal"><blockquote>Tenho medo de ficar com um olhar artificial.</blockquote><p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>O planejamento é individual e busca um olhar mais descansado, não um rosto diferente.</p></div>
+      <div class="q reveal"><blockquote>Às vezes sinto peso nos olhos, como se enxergasse menos.</blockquote><p><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Em alguns casos, o excesso de pele reduz o campo de visão. O oftalmologista avalia também a função.</p></div>
+    </div>
+    <div class="center reveal"><a class="btn wa" data-wa href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Agendar minha avaliação</a></div>
+  </div>
+</section>
+
+<style>
+.ana{position:relative;height:300vh;background:radial-gradient(70% 60% at 68% 42%,#fff 0,#f1f4f2 55%,#e6ece9 100%)}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity .6s}
+.stage.ready canvas{opacity:1}
+.cap{position:absolute;inset:0;display:flex;align-items:center;pointer-events:none;padding-top:var(--top)}
+.cap .wrap{width:100%}
+.cap-in{max-width:min(470px,40vw);opacity:0;will-change:opacity,transform,filter;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:30px 32px;border-radius:16px;box-shadow:0 24px 60px -30px rgba(15,42,35,.35)}
+.cap .k{font-size:14px;color:var(--green);font-weight:500;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.cap .k i{font-style:normal;width:26px;height:26px;border-radius:50%;border:1px solid #b9cdc3;display:grid;place-items:center;font-size:12px}
+.cap h2{font-size:clamp(26px,2.9vw,38px)}
+.cap p{margin-top:14px;color:var(--mute)}
+.cap small{display:block;margin-top:14px;font-size:13px;color:var(--mute)}
+.load{position:absolute;right:12%;top:50%;width:120px;height:2px;background:var(--line);overflow:hidden}.load i{display:block;height:100%;width:0;background:var(--green);transition:width .3s}.ready .load{opacity:0;transition:opacity .6s}
+.no3d .cap-in{opacity:1!important}
+@media(max-width:820px){.cap{align-items:flex-start;padding-top:calc(var(--top) + 14px)}.cap-in{max-width:100%;padding:20px}.cap p{font-size:16px}.load{left:50%;right:auto;top:72%;transform:translateX(-50%)}}
+</style>
+<section class="ana" id="procedimento" aria-label="A blefaroplastia">
   <div class="stage" id="stage">
     <canvas id="eye" aria-hidden="true"></canvas>
     <div class="load" aria-hidden="true"><i id="loadbar"></i></div>
-    <svg class="fallback" viewBox="0 0 600 300" fill="none" stroke="#1d4a3e" stroke-width="1.2" aria-hidden="true"><path d="M30 160C160 50 440 50 570 160"/><path d="M30 160C160 250 440 250 570 160"/><path d="M80 118C200 20 400 20 520 118" opacity=".4"/><circle cx="300" cy="155" r="62"/><circle cx="300" cy="155" r="25" fill="#1d4a3e"/></svg>
-    
-    <div class="hero">
-      <div class="wrap">
-        <div class="hero-in" id="heroIn">
-          <div class="seal"><span>Dr. Horst Naconecy</span><span>Médico oftalmologista</span><span>CRM-SP 202529</span></div>
-          <h1>Um olhar mais descansado, com a segurança de quem cuida dos seus olhos.</h1>
-          <p class="lead">Blefaroplastia e cirurgia das pálpebras feitas por médico oftalmologista, com avaliação individual, resultado natural e acompanhamento direto do início ao pós-operatório. Atendimento em São Bernardo do Campo, para todo o ABC e São Paulo.</p>
-          <div class="ctas">
-            <a class="btn pri wa" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg>Agendar minha avaliação</a>
-            <a class="btn ghost" href="#procedimento">Conhecer o procedimento</a>
-          </div>
-          <div class="perks"><span>Atendimento particular</span><span>Avaliação com o próprio médico</span><span>Condições acessíveis</span></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="cap" data-from=".13" data-to=".4"><div class="wrap"><div class="cap-in">
+    <div class="cap" data-from="-1" data-to=".14"><div class="wrap"><div class="cap-in">
+      <div class="k">Por dentro do procedimento</div>
+      <h2>Veja onde ficam as incisões.</h2>
+      <p>Role a página para acompanhar, num escaneamento 3D real, a marcação feita nas linhas naturais do olho.</p>
+    </div></div></div>
+    <div class="cap" data-from=".15" data-to=".42"><div class="wrap"><div class="cap-in">
       <div class="k"><i>1</i>A marcação</div>
       <h2>Incisões discretas, nas linhas naturais do olho.</h2>
       <p>A blefaroplastia remove o excesso de pele e trata as bolsas das pálpebras com incisões discretas, posicionadas nas linhas naturais do olho.</p>
     </div></div></div>
-    <div class="cap" data-from=".42" data-to=".68"><div class="wrap"><div class="cap-in">
+    <div class="cap" data-from=".44" data-to=".7"><div class="wrap"><div class="cap-in">
       <div class="k"><i>2</i>O objetivo</div>
       <h2>Um olhar mais leve, sem mudar quem você é.</h2>
       <p>O objetivo não é mudar quem você é, e sim devolver ao seu olhar a leveza que ele já teve.</p>
+      <small>Ilustração 3D educativa. A indicação e o resultado dependem da avaliação individual.</small>
     </div></div></div>
-    <div class="cap" data-from=".71" data-to="1.01"><div class="wrap"><div class="cap-in">
-      <div class="k"><i>3</i>Quem opera</div>
-      <h2>Suas pálpebras protegem seus olhos. Quem opera precisa conhecer os dois.</h2>
-      <p>As pálpebras protegem a superfície do olho, distribuem a lágrima e participam do conforto da sua visão.</p>
+    <div class="cap" data-from=".72" data-to="1.01"><div class="wrap"><div class="cap-in">
+      <div class="k"><i>3</i>Cada caso é um caso</div>
+      <h2>Cada rosto é único.</h2>
+      <p>Na avaliação, o Dr. Horst indica a técnica ou a associação de técnicas mais adequada para você, sempre buscando um resultado natural.</p>
     </div></div></div>
-    <p class="credit">Escaneamento 3D real: “Eye” por <a href="https://www.artec3d.com/3d-models/eye" target="_blank" rel="noopener">Artec 3D</a> (CC BY 3.0). Imagem ilustrativa.</p>
-
-    <div class="cue" id="cue">Role para continuar</div>
   </div>
 </section>
 
 <style>
-.who{background:var(--deep);color:#eef3f0}
-.who .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:center;padding-top:clamp(56px,7vw,90px);padding-bottom:clamp(56px,7vw,90px)}
-.ph{position:relative;border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#dfe8e3,#c4d4cb);display:grid;place-items:center;color:#46645a;font-size:14px;text-align:center}
-.ph svg{opacity:.55}
-.ph small{position:absolute;bottom:14px;left:0;right:0;font-size:12px}
-.who .ph{aspect-ratio:4/5;max-height:520px;background:linear-gradient(160deg,#284a40,#1a362f);color:#a7c3b5}
-.who h2{font-size:clamp(30px,3.6vw,46px)}
-.who p{color:#c3d1ca;margin-top:20px;max-width:56ch}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border-top:1px solid rgba(255,255,255,.14)}
-.facts div{padding:20px 22px 4px;border-left:1px solid rgba(255,255,255,.14)}.facts div:first-child{border-left:0;padding-left:0}
-.facts b{display:block;font-weight:400;font-size:15px;color:#fff;line-height:1.35}
-.facts span{display:block;margin-top:4px;font-size:13px;line-height:1.45;color:#9fb6ab}
-.who .btn{margin-top:36px}
-@media(max-width:820px){.who .wrap{grid-template-columns:minmax(0,1fr)}.who .ph{max-height:420px}.facts{grid-template-columns:minmax(0,1fr)}.facts div,.facts div:first-child{padding:16px 0;border-left:0;border-bottom:1px solid rgba(255,255,255,.14)}}
-</style>
-<section class="who" aria-label="Quem cuida de você">
-  <div class="wrap">
-    <div class="ph reveal"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><small>Foto do Dr. Horst em ambiente clínico</small></div>
-    <div class="reveal">
-      <div class="eyebrow" style="color:var(--sage)">Quem cuida de você</div>
-      <h2>Avaliação, cirurgia e pós-operatório com o mesmo médico.</h2>
-      <p>Sou médico oftalmologista e dedico minha atuação cirúrgica principalmente às pálpebras e ao segmento anterior do olho. Acompanho pessoalmente cada etapa, da primeira consulta à recuperação.</p>
-      <div class="facts">
-        <div><b>Médico oftalmologista</b><span>CRM-SP 202529</span></div>
-        <div><b>Fellowship em Córnea e Pálpebras</b><span>Plástica Ocular</span></div>
-        <div><b>Bascom Palmer Eye Institute</b><span>Aperfeiçoamento internacional (EUA)</span></div>
-      </div>
-      <a class="btn light" href="#sobre">Conheça o Dr. Horst</a>
-    </div>
-  </div>
-</section>
-
-<style>
-.pain .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:start}
-.pain .lead{margin-top:24px}
-.signs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.signs li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:17px;line-height:1.45}
-.signs svg{width:44px;height:44px;padding:10px;border-radius:50%;background:var(--soft);color:var(--green)}
-.pin{position:sticky;top:120px}@media(max-width:860px){.pin{position:static}}
-.close-note{margin-top:30px;padding:24px 26px;background:var(--mint);border-radius:6px;color:var(--deep);font-size:17px}
-@media(max-width:860px){.pain .wrap{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="sec pain" aria-labelledby="dores-t">
-  <div class="wrap">
-    <div class="reveal pin">
-      <div class="eyebrow">Você se identifica?</div>
-      <h2 id="dores-t">Você se olha no espelho e sente que seu olhar envelheceu antes de você?</h2>
-      <p class="lead">Com o tempo, a pele das pálpebras perde firmeza e as bolsas ficam mais evidentes. O resultado é um olhar que parece cansado, triste ou pesado, mesmo quando você está bem.</p>
-    </div>
-    <div class="reveal">
-      <ul class="signs">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 13c3-4.5 15-4.5 18 0"/><path d="M4 9.5c3.5-3.5 12.5-3.5 16 0"/><circle cx="12" cy="13.5" r="2.5"/></svg>Excesso de pele nas pálpebras superiores, que pesa sobre os olhos</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 10c3 4.5 15 4.5 18 0"/><path d="M6 15.5c3.5 2.5 8.5 2.5 12 0"/><circle cx="12" cy="9.5" r="2.3"/></svg>Bolsas embaixo dos olhos, que não melhoram com descanso ou cremes</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></svg>Aparência de cansaço constante, mesmo depois de uma boa noite de sono</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 20 14 10"/><path d="m14 10 2.5-5.5 3 3L14 10"/></svg>Maquiagem que borra ou some na dobra da pálpebra</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><path d="M4 4l16 16"/></svg>Em alguns casos, sensação de peso ou campo de visão reduzido</li>
-      </ul>
-      <p class="close-note">Esses sinais têm causa anatômica e podem ser tratados. O primeiro passo é uma avaliação cuidadosa, feita por quem entende da região dos olhos.</p>
-    </div>
-  </div>
-</section>
-
-<style>
-.sol{background:var(--soft)}
-.sol-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:end;margin-bottom:56px}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.card{background:#fff;border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
+.procs{background:var(--soft)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.card{background:#fff;border-radius:14px;padding:0 0 26px;overflow:hidden;display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);transition:transform .3s,box-shadow .3s}
 .card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -30px rgba(15,42,35,.35)}
-.card{padding:0 0 28px;overflow:hidden}.card h3,.card p{padding:0 26px}.card h3{margin-top:10px}
-.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:8px;transition:transform .8s cubic-bezier(.2,.7,.2,1)}.card:hover img{transform:scale(1.04)}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:8px}
+.card h3,.card p{padding:0 24px}
 .card p{color:var(--mute);font-size:16px}
-.imgnote{margin:14px 0 0;font-size:13px;color:var(--mute)}
-.sol-foot{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
-.sol-foot p{max-width:62ch;color:var(--mute)}
-@media(max-width:900px){.sol-head{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:minmax(0,1fr)}.sol-foot .btn{width:100%}}
+.imgnote{margin-top:14px;font-size:13px;color:var(--mute)}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec sol" id="procedimento" aria-labelledby="sol-t">
+<section class="sec procs" aria-labelledby="procs-t">
   <div class="wrap">
-    <div class="sol-head reveal">
-      <div><div class="eyebrow">A solução</div><h2 id="sol-t">Blefaroplastia: cirurgia das pálpebras para um olhar mais leve e natural</h2></div>
-      <p class="lead">A blefaroplastia remove o excesso de pele e trata as bolsas das pálpebras com incisões discretas, posicionadas nas linhas naturais do olho. O objetivo não é mudar quem você é, e sim devolver ao seu olhar a leveza que ele já teve.</p>
-    </div>
+    <div class="reveal"><div class="eyebrow">Tratamentos</div><h2 id="procs-t">Qual técnica é a certa para você?</h2><p class="lead" style="margin-top:18px">A indicação é feita na avaliação, conforme o que incomoda você e a anatomia das suas pálpebras.</p></div>
     <div class="cards">
       <article class="card reveal"><img src="proc-superior.webp" alt="Close da região dos olhos de um homem maduro, com a pálpebra superior pesada" width="900" height="600"><h3>Blefaroplastia superior</h3><p>Trata o excesso de pele das pálpebras de cima, que pesa e fecha o olhar.</p></article>
       <article class="card reveal"><img src="proc-inferior.webp" alt="Close da pele abaixo do olho, com textura e flacidez naturais" width="900" height="600"><h3>Blefaroplastia inferior</h3><p>Trata as bolsas e a flacidez abaixo dos olhos.</p></article>
       <article class="card reveal"><img src="proc-supercilios.webp" alt="Close do olho e da sobrancelha de uma mulher madura" width="900" height="600"><h3>Lifting de supercílios</h3><p>Reposiciona sobrancelhas caídas, que contribuem para o aspecto cansado. Pode ser associado à blefaroplastia.</p></article>
     </div>
     <p class="imgnote">Imagens ilustrativas de bancos de imagem; não são pacientes.</p>
-    <div class="sol-foot reveal">
-      <p>Cada rosto é único. Na avaliação, o Dr. Horst indica a técnica ou a associação de técnicas mais adequada para você, sempre buscando um resultado natural.</p>
-      <a class="btn pri wa" href="#">Quero saber se a blefaroplastia é para mim</a>
+    <div class="cta reveal">
+      <a class="btn wa" data-wa="mim" href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Quero saber se a blefaroplastia é para mim</a>
     </div>
   </div>
 </section>
 
 <style>
-.why{background:var(--deep);color:#eef3f0;position:relative;overflow:hidden}
-.why::before{content:"";position:absolute;inset:auto -10% -40% 30%;height:90%;background:radial-gradient(closest-side,rgba(168,200,183,.16),transparent);pointer-events:none}
-.why .wrap{position:relative}
-.why .lead{color:#c3d1ca;margin-top:24px}
-.why h2{max-width:20ch}
-.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:64px}
-.pillar{border-top:1px solid rgba(255,255,255,.18);padding-top:28px}
-.pillar svg{color:var(--sage);margin-bottom:22px}
-.pillar p{color:#b7c8c0;margin-top:10px;font-size:16px}
-.quote{margin-top:80px;font-size:clamp(26px,3.2vw,40px);font-weight:300;letter-spacing:-.02em;line-height:1.2;max-width:24ch}
-@media(max-width:860px){.pillars{grid-template-columns:minmax(0,1fr);gap:30px}}
+.doc{background:var(--deep);color:#eef3f0;position:relative;overflow:hidden}
+.doc .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,90px);align-items:center}
+.ph{position:relative;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,#284a40,#1a362f);display:grid;place-items:center;color:#a7c3b5;text-align:center;aspect-ratio:4/5}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.doc h2{max-width:20ch}
+.doc .lead{color:#c3d1ca;margin-top:20px}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+.pillar{border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+.pillar h3{font-size:17px}
+.pillar p{color:#b7c8c0;margin-top:8px;font-size:15px}
+.doc blockquote{margin:34px 0 0;font-size:clamp(20px,2vw,24px);font-weight:300;line-height:1.4;color:#fff}
+.cv{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:8px;font-size:15px;color:#d3ded9}
+.cv li{padding-left:22px;position:relative}.cv li::before{content:"";position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:50%;border:2px solid var(--sage)}
+@media(max-width:900px){.doc .wrap{grid-template-columns:minmax(0,1fr)}.ph{max-height:440px;aspect-ratio:auto;min-height:340px}.pillars{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
-<section class="sec why" aria-labelledby="why-t">
+<section class="sec doc" id="sobre" aria-labelledby="doc-t">
   <div class="wrap">
+    <div class="ph reveal"><img src="dr-horst-consultorio.webp" alt="Dr. Horst Naconecy no consultório" width="800" height="1000" loading="lazy"></div>
     <div class="reveal">
-      <div class="eyebrow" style="color:var(--sage)">Por que um oftalmologista</div>
-      <h2 id="why-t">Suas pálpebras protegem seus olhos. Quem opera precisa conhecer os dois.</h2>
-      <p class="lead">As pálpebras não são só estética. Elas protegem a superfície do olho, distribuem a lágrima e participam do conforto da sua visão. Por isso, ser avaliado, operado e acompanhado por um médico oftalmologista é uma escolha que une beleza e cuidado com a função ocular.</p>
-    </div>
-    <div class="pillars">
-      <div class="pillar reveal"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><h3>Conhecimento do olho e da região ao redor</h3><p>Formação dedicada aos olhos, às pálpebras e à função visual.</p></div>
-      <div class="pillar reveal"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><h3>Estética com segurança</h3><p>O resultado natural vem junto da preservação do conforto e da proteção dos olhos.</p></div>
-      <div class="pillar reveal"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 12h10"/><circle cx="12" cy="12" r="2"/></svg><h3>Acompanhamento médico de ponta a ponta</h3><p>Você é atendido pelo mesmo médico na avaliação, na cirurgia e no pós-operatório.</p></div>
-    </div>
-    <p class="quote reveal">Beleza no olhar, com a segurança de quem entende dos olhos.</p>
-  </div>
-</section>
-
-<style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,7vw,110px);align-items:center}
-.about .ph{aspect-ratio:4/5}
-.about .lead{margin-top:24px}
-.cv{list-style:none;padding:0;margin:32px 0 0;border-top:1px solid var(--line)}
-.cv li{padding:15px 0 15px 30px;border-bottom:1px solid var(--line);position:relative;font-size:16px}
-.cv li::before{content:"";position:absolute;left:4px;top:24px;width:10px;height:10px;border-radius:50%;border:2px solid var(--green)}
-blockquote{margin:36px 0 0;font-size:clamp(22px,2.3vw,28px);font-weight:300;line-height:1.35;letter-spacing:-.015em;color:var(--green)}
-@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about .ph{max-height:460px}}
-</style>
-<section class="sec about" id="sobre" aria-labelledby="sobre-t">
-  <div class="wrap">
-    <div class="ph reveal"><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><small>Retrato do Dr. Horst · consultório ou centro cirúrgico</small></div>
-    <div class="reveal">
-      <div class="eyebrow">Sobre</div>
-      <h2 id="sobre-t">Conheça o Dr. Horst Naconecy</h2>
-      <p class="lead">Sou médico oftalmologista e dedico minha atuação cirúrgica principalmente às pálpebras e ao segmento anterior do olho. Acredito que um bom resultado nasce de três coisas: conhecimento técnico, avaliação individual e proximidade com o paciente. Por isso, acompanho pessoalmente cada etapa, da primeira consulta à recuperação.</p>
+      <div class="eyebrow" style="color:var(--sage)">Sou o Dr. Horst</div>
+      <h2 id="doc-t">Suas pálpebras protegem seus olhos. Quem opera precisa conhecer os dois.</h2>
+      <p class="lead">Sou médico oftalmologista e dedico minha atuação cirúrgica principalmente às pálpebras e ao segmento anterior do olho. Acompanho pessoalmente cada etapa, da primeira consulta à recuperação.</p>
+      <div class="pillars">
+        <div class="pillar"><h3>Conhecimento do olho e da região ao redor</h3><p>Formação dedicada aos olhos, às pálpebras e à função visual.</p></div>
+        <div class="pillar"><h3>Estética com segurança</h3><p>O resultado natural vem junto da preservação do conforto e da proteção dos olhos.</p></div>
+        <div class="pillar"><h3>O mesmo médico do início ao fim</h3><p>Na avaliação, na cirurgia e no pós-operatório.</p></div>
+      </div>
       <ul class="cv">
-        <li>Médico oftalmologista · CRM-SP 202529</li>
         <li>Fellowship em Córnea e Pálpebras / Plástica Ocular</li>
-        <li>Formação complementar em Córnea e Segmento Anterior</li>
-        <li>Curso em Cirurgia Refrativa</li>
-        <li>Experiência de formação e aperfeiçoamento internacional no Bascom Palmer Eye Institute (EUA)</li>
+        <li>Formação complementar em Córnea e Segmento Anterior · Curso em Cirurgia Refrativa</li>
+        <li>Formação e aperfeiçoamento internacional no Bascom Palmer Eye Institute (EUA)</li>
       </ul>
       <blockquote>“Meu objetivo é que você se reconheça no espelho, só que com um olhar mais descansado.”</blockquote>
+      <div class="cta">
+        <a class="btn wa inv" data-wa href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Agendar avaliação com o Dr. Horst</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.price .lead{margin-top:20px}
+.tag{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(26px,4vw,44px);box-shadow:0 30px 70px -40px rgba(15,42,35,.4);position:relative;overflow:hidden}
+.tag::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:linear-gradient(90deg,var(--green),var(--sage))}
+.tag .t{font-size:15px;color:var(--green);font-weight:500}
+.tag .v{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:8px 0 14px}
+.tag .v small{font-size:17px;color:var(--mute)}.tag .v b{font-weight:300;font-size:clamp(52px,6.5vw,80px);letter-spacing:-.04em;line-height:1;color:var(--deep)}
+.tag ul{list-style:none;padding:0;margin:0 0 6px;display:grid;gap:10px;font-size:15.5px}
+.tag li{display:flex;gap:10px;align-items:flex-start}.tag li svg{flex:none;margin-top:3px;color:var(--wa)}
+.tag p{color:var(--mute);font-size:14px;margin-top:14px}
+.tag .btn{width:100%;margin-top:22px}
+@media(max-width:900px){.price .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec price" aria-labelledby="inv-t">
+  <div class="wrap">
+    <div class="reveal"><div class="eyebrow">Investimento</div><h2 id="inv-t">Qualificação médica com investimento acessível</h2><p class="lead">Cuidar do seu olhar com um médico oftalmologista qualificado não precisa estar fora do seu alcance. Neste momento, o Dr. Horst oferece condições especiais para a blefaroplastia, sem abrir mão da segurança, da técnica e do acompanhamento próximo.</p></div>
+    <div class="tag reveal">
+      <div class="t">Blefaroplastia superior</div>
+      <div class="v"><small>a partir de</small><b>R$ 3.000</b></div>
+      <ul>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Avaliação individual com o próprio médico</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Cirurgia realizada pelo Dr. Horst</li>
+        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>Acompanhamento até a recuperação completa</li>
+      </ul>
+      <p>O valor final depende da avaliação e da associação de procedimentos. Atendimento particular. Consulte as condições de pagamento.</p>
+      <a class="btn wa" data-wa="preco" href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Consultar condições pelo WhatsApp</a>
     </div>
   </div>
 </section>
@@ -305,16 +344,16 @@ blockquote{margin:36px 0 0;font-size:clamp(22px,2.3vw,28px);font-weight:300;line
 <style>
 .how{background:var(--soft)}
 .how h2{max-width:22ch}
-.steps{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;position:relative;counter-reset:s}
+.steps{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;position:relative;counter-reset:s}
 .steps::before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:var(--line)}
 .steps::after{content:"";position:absolute;left:0;top:22px;height:2px;width:calc(var(--fill,0)*100%);background:var(--green);transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
 .steps li{position:relative;counter-increment:s}
-.steps li::before{content:counter(s);position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;border:2px solid var(--green);color:var(--green);font-weight:500;margin-bottom:24px}
+.steps li::before{content:counter(s);position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#fff;border:2px solid var(--green);color:var(--green);font-weight:600;margin-bottom:20px}
+.steps h3{font-size:18px}
 .steps p{color:var(--mute);font-size:15px;margin-top:8px}
-.how .btn{margin-top:56px}
-@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps::before,.steps::after{left:22px;right:auto;top:0;bottom:0;width:2px;height:auto}.steps::after{height:calc(var(--fill,0)*100%);width:2px;transition:height 1.6s}.steps li{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:20px;padding-bottom:30px}.steps li::before{grid-row:span 2;margin:0}.how .btn{width:100%}}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);gap:0}.steps::before,.steps::after{left:22px;right:auto;top:0;bottom:0;width:2px;height:auto}.steps::after{height:calc(var(--fill,0)*100%);width:2px;transition:height 1.6s}.steps li{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:18px;padding-bottom:26px}.steps li::before{grid-row:span 2;margin:0}}
 </style>
-<section class="sec how" id="como" aria-labelledby="como-t">
+<section class="sec how" aria-labelledby="como-t">
   <div class="wrap">
     <div class="reveal"><div class="eyebrow">Como funciona</div><h2 id="como-t">Do primeiro contato à recuperação, você sabe exatamente o que esperar</h2></div>
     <ol class="steps" id="steps">
@@ -324,108 +363,28 @@ blockquote{margin:36px 0 0;font-size:clamp(22px,2.3vw,28px);font-weight:300;line
       <li><h3>Cirurgia</h3><p>Realizada pelo próprio Dr. Horst, com técnica cuidadosa e foco em segurança.</p></li>
       <li><h3>Acompanhamento</h3><p>Consultas de retorno com o mesmo médico até a sua recuperação completa.</p></li>
     </ol>
-    <a class="btn pri wa" href="#">Agendar minha avaliação</a>
-  </div>
-</section>
-
-<style>
-.place-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:end;margin-bottom:48px}
-.addr{margin-top:18px;font-weight:500;color:var(--green);display:flex;gap:10px;align-items:flex-start}
-.gallery{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:auto auto;gap:14px}
-.gallery .ph{aspect-ratio:4/3}
-.gallery .ph:first-child{grid-row:span 2;aspect-ratio:auto;min-height:100%}
-.map{grid-column:span 2;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:26px 28px;border-radius:6px;background:var(--deep);color:#eef3f0;text-decoration:none;position:relative;overflow:hidden;min-height:150px}
-.map svg.bg{position:absolute;inset:0;width:100%;height:100%;opacity:.25}
-.map div{position:relative}.map b{display:block;font-weight:500;font-size:18px}.map span{font-size:14px;color:#a9bfb4}
-.map .btn{position:relative;min-height:46px}
-@media(max-width:900px){.place-head{grid-template-columns:minmax(0,1fr)}.gallery{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gallery .ph:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/3}}
-</style>
-<section class="sec" aria-labelledby="local-t">
-  <div class="wrap">
-    <div class="place-head reveal">
-      <div><div class="eyebrow">Local de atendimento</div><h2 id="local-t">Atendimento próximo, em estrutura preparada para você</h2></div>
-      <div><p class="lead">As avaliações e procedimentos são realizados na Squad Clinic, em São Bernardo do Campo, com fácil acesso para quem vem de todo o ABC Paulista e de São Paulo. Um ambiente acolhedor, pensado para que você se sinta seguro em cada etapa.</p>
-      <p class="addr"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Rua Banda, 630, Jardim do Mar, São Bernardo do Campo – SP</p></div>
-    </div>
-    <div class="gallery reveal">
-      <div class="ph"><small>Recepção</small></div>
-      <div class="ph"><small>Consultório</small></div>
-      <div class="ph"><small>Sala de procedimentos</small></div>
-      <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Banda%2C%20630%2C%20Jardim%20do%20Mar%2C%20S%C3%A3o%20Bernardo%20do%20Campo%20-%20SP" target="_blank" rel="noopener">
-        <svg class="bg" viewBox="0 0 400 150" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#a8c8b7" stroke-width="1" aria-hidden="true"><path d="M0 40h400M0 95h400M60 0v150M150 0v150M260 0v150M340 0v150M0 130 400 10"/></svg>
-        <div><b>Squad Clinic · São Bernardo do Campo</b><span>Rua Banda, 630, Jardim do Mar</span></div>
-        <span class="btn light">Abrir no Google Maps</span>
-      </a>
+    <div class="cta reveal">
+      <a class="btn wa" data-wa href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Dar o primeiro passo: agendar avaliação</a>
     </div>
   </div>
 </section>
 
 <style>
-.more{background:var(--soft)}
-.more-head{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:end;margin-bottom:48px}
-.more-head .lead{margin-top:20px}
-.grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.grid6 article{background:#fff;padding:30px 28px;transition:background .3s}
-.grid6 article:hover{background:#fbfcfb}
-.grid6 p{color:var(--mute);font-size:16px;margin-top:8px}
-@media(max-width:900px){.grid6{grid-template-columns:minmax(0,1fr)}.more-head .btn{width:100%}}
-</style>
-<section class="sec more" aria-labelledby="outros-t">
-  <div class="wrap">
-    <div class="more-head reveal">
-      <div><div class="eyebrow">Outros procedimentos</div><h2 id="outros-t">Cuidado completo para seus olhos e pálpebras</h2><p class="lead">Além da blefaroplastia, o Dr. Horst realiza outros procedimentos das pálpebras e da superfície dos olhos.</p></div>
-      <a class="btn ghost wa" href="#">Tirar dúvidas pelo WhatsApp</a>
-    </div>
-    <div class="grid6 reveal">
-      <article><h3>Ptose palpebral</h3><p>Correção da pálpebra caída, que pode cansar o olhar e atrapalhar a visão.</p></article>
-      <article><h3>Xantelasma</h3><p>Remoção das manchas amareladas ao redor dos olhos.</p></article>
-      <article><h3>Pequenas cirurgias palpebrais</h3><p>Tratamento de calázio, cistos e outras lesões benignas.</p></article>
-      <article><h3>Pterígio</h3><p>Retirada da “carne crescida” no olho, que causa vermelhidão, irritação e incômodo.</p></article>
-      <article><h3>Crosslinking corneano</h3><p>Tratamento para estabilizar o ceratocone e ajudar a conter sua progressão.</p></article>
-      <article><h3>Cirurgia refrativa</h3><p>Para quem quer depender menos de óculos e lentes de contato.</p></article>
-    </div>
-  </div>
-</section>
-
-<style>
-.price .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
-.price .lead{margin-top:24px}
-.tag{background:var(--deep);color:#eef3f0;border-radius:10px;padding:clamp(28px,4vw,48px);position:relative;overflow:hidden}
-.tag::after{content:"";position:absolute;right:-30%;top:-40%;width:80%;height:120%;background:radial-gradient(closest-side,rgba(168,200,183,.22),transparent)}
-.tag .t{font-size:15px;color:var(--sage)}
-.tag .v{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:10px 0 16px}
-.tag .v small{font-size:17px;color:#c3d1ca}.tag .v b{font-weight:300;font-size:clamp(52px,6.5vw,84px);letter-spacing:-.04em;line-height:1}
-.tag p{color:#b7c8c0;font-size:15px;max-width:44ch;position:relative}
-.tag .btn{margin-top:28px;position:relative}
-@media(max-width:860px){.price .wrap{grid-template-columns:minmax(0,1fr)}.tag .btn{width:100%}}
-</style>
-<section class="sec price" aria-labelledby="inv-t">
-  <div class="wrap">
-    <div class="reveal"><div class="eyebrow">Investimento</div><h2 id="inv-t">Qualificação médica com investimento acessível</h2><p class="lead">Cuidar do seu olhar com um médico oftalmologista qualificado não precisa estar fora do seu alcance. Neste momento, o Dr. Horst oferece condições especiais para a blefaroplastia, sem abrir mão da segurança, da técnica e do acompanhamento próximo.</p></div>
-    <div class="tag reveal">
-      <div class="t">Blefaroplastia superior</div>
-      <div class="v"><small>a partir de</small><b>R$ 3.000</b></div>
-      <p>O valor final depende da avaliação e da associação de procedimentos. Consulte as condições de pagamento.</p>
-      <a class="btn light wa" href="#">Consultar condições pelo WhatsApp</a>
-    </div>
-  </div>
-</section>
-
-<style>
-.faq{background:var(--soft)}
 .faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:start}
 .faq details{border-bottom:1px solid #d3dbd7}
 .faq details:first-of-type{border-top:1px solid #d3dbd7}
-.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-size:18px;font-weight:500;min-height:44px}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:18px;font-weight:500;min-height:44px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid #c5d0cb;background:linear-gradient(var(--green),var(--green)) center/12px 1.5px no-repeat,linear-gradient(var(--green),var(--green)) center/1.5px 12px no-repeat;transition:transform .3s}
 .faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{padding:0 50px 26px 0;color:var(--mute)}
-@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}.faq summary{font-size:17px}.faq details p{padding-right:0}}
+.faq details p{padding:0 50px 24px 0;color:var(--mute)}
+.side p{color:var(--mute);margin-top:16px}
+@media(max-width:900px){.faq .wrap{grid-template-columns:minmax(0,1fr)}.faq summary{font-size:17px}.faq details p{padding-right:0}}
 </style>
 <section class="sec faq" id="duvidas" aria-labelledby="faq-t">
   <div class="wrap">
-    <div class="reveal"><div class="eyebrow">Perguntas frequentes</div><h2 id="faq-t">Dúvidas comuns sobre a blefaroplastia</h2></div>
+    <div class="reveal side"><div class="eyebrow">Perguntas frequentes</div><h2 id="faq-t">Dúvidas comuns sobre a blefaroplastia</h2><p>Não encontrou sua dúvida? Fale com a equipe do Dr. Horst pelo WhatsApp.</p>
+      <div class="cta"><a class="btn ghost" data-wa="duvida" href="#">Tirar dúvidas pelo WhatsApp</a></div></div>
     <div class="reveal">
       <details open><summary>A cirurgia dói?</summary><p>O procedimento é feito com anestesia, para seu conforto. No pós-operatório, o desconforto costuma ser leve e controlado com as medicações orientadas pelo médico.</p></details>
       <details><summary>Quanto tempo dura a recuperação?</summary><p>O inchaço e os hematomas diminuem gradualmente nas primeiras semanas. O tempo para voltar à rotina varia de pessoa para pessoa e é explicado em detalhes na avaliação.</p></details>
@@ -439,32 +398,65 @@ blockquote{margin:36px 0 0;font-size:clamp(22px,2.3vw,28px);font-weight:300;line
 </section>
 
 <style>
+.place{background:var(--soft)}
+.place .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,70px);align-items:center}
+.place .lead{margin-top:18px}
+.addr{margin-top:18px;font-weight:500;color:var(--green);display:flex;gap:10px;align-items:flex-start}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gal .p{aspect-ratio:3/4;border-radius:10px;background:linear-gradient(160deg,#dfe8e3,#c4d4cb);display:grid;place-items:end center;padding:12px;font-size:12px;color:#46645a;text-align:center}
+.more{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.more h3{font-size:17px;margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:14px;padding:7px 12px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+@media(max-width:900px){.place .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec place" aria-labelledby="local-t">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Local de atendimento</div>
+      <h2 id="local-t">Atendimento próximo, em estrutura preparada para você</h2>
+      <p class="lead">As avaliações e procedimentos são realizados na Squad Clinic, em São Bernardo do Campo, com fácil acesso para quem vem de todo o ABC Paulista e de São Paulo.</p>
+      <p class="addr"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;margin-top:3px"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Rua Banda, 630, Jardim do Mar, São Bernardo do Campo – SP · <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Banda%2C%20630%2C%20Jardim%20do%20Mar%2C%20S%C3%A3o%20Bernardo%20do%20Campo%20-%20SP" target="_blank" rel="noopener">Ver no mapa</a></span></p>
+      <div class="more">
+        <h3>O Dr. Horst também trata</h3>
+        <div class="tags"><span>Ptose palpebral</span><span>Xantelasma</span><span>Calázio e cistos</span><span>Pterígio</span><span>Crosslinking corneano</span><span>Cirurgia refrativa</span></div>
+      </div>
+    </div>
+    <div class="gal reveal"><div class="p">Recepção</div><div class="p">Consultório</div><div class="p">Sala de procedimentos</div></div>
+  </div>
+</section>
+
+<style>
 .end{background:var(--deep);color:#eef3f0}
 .end .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,90px);align-items:start}
-.end h2{font-size:clamp(34px,4.4vw,56px)}
-.end .lead{color:#c3d1ca;margin:24px 0 36px}
-form{background:#fff;color:var(--ink);border-radius:10px;padding:clamp(24px,3.4vw,40px);display:grid;gap:16px}
-form h3{font-size:22px}
+.end h2{font-size:clamp(32px,4.2vw,52px)}
+.end .lead{color:#c3d1ca;margin-top:20px}
+form{background:#fff;color:var(--ink);border-radius:16px;padding:clamp(24px,3.4vw,38px);display:grid;gap:16px}
+form h3{font-size:21px}
+form > p{color:var(--mute);font-size:15px;margin-top:-8px}
 label{display:grid;gap:6px;font-size:14px;color:var(--mute)}
-input,select{font:16px Geist,system-ui,sans-serif;height:52px;border:1px solid #cdd6d2;border-radius:8px;padding:0 14px;background:#fff;color:var(--ink);width:100%}
+input,select{font:16px Geist,system-ui,sans-serif;height:52px;border:1px solid #cdd6d2;border-radius:10px;padding:0 14px;background:#fff;color:var(--ink);width:100%}
 input:focus,select:focus{border-color:var(--green)}
-form .btn{width:100%;margin-top:6px}
-.ok{display:none;padding:18px;border-radius:8px;background:var(--mint);color:var(--deep);font-size:16px}
+form .btn{width:100%;margin-top:4px;background:var(--green);color:#fff}
+.ok{display:none;padding:18px;border-radius:10px;background:var(--mint);color:var(--deep);font-size:16px}
 form.sent .ok{display:block}form.sent .flds{display:none}
 .flds{display:grid;gap:16px}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-@media(max-width:900px){.end .wrap{grid-template-columns:minmax(0,1fr)}.end .btn.light{width:100%}}
+@media(max-width:900px){.end .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.two{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="sec end" aria-labelledby="end-t">
+<section class="sec end" id="agendar" aria-labelledby="end-t">
   <div class="wrap">
     <div class="reveal">
       <h2 id="end-t">Seu olhar merece o cuidado de quem entende dos olhos.</h2>
       <p class="lead">Agende sua avaliação com o Dr. Horst e descubra, com segurança e sem compromisso, o melhor caminho para um olhar mais descansado e natural.</p>
-      <a class="btn light wa" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg>Agendar minha avaliação pelo WhatsApp</a>
+      <div class="cta">
+        <a class="btn wa inv" data-wa href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Agendar minha avaliação pelo WhatsApp</a>
+      </div>
     </div>
     <form id="form" class="reveal" novalidate>
       <h3>Prefere que a gente entre em contato?</h3>
+      <p>Deixe seu WhatsApp e a equipe chama você.</p>
       <div class="flds">
         <label for="f-nome">Nome<input id="f-nome" name="nome" autocomplete="name" required></label>
         <label for="f-wa">WhatsApp<input id="f-wa" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(11) 90000-0000" required></label>
@@ -472,7 +464,7 @@ form.sent .ok{display:block}form.sent .flds{display:none}
           <label for="f-proc">Procedimento de interesse<select id="f-proc" name="procedimento"><option>Blefaroplastia</option><option>Lifting de supercílios</option><option>Outros procedimentos</option><option>Ainda não sei</option></select></label>
           <label for="f-hora">Melhor horário para contato<select id="f-hora" name="horario"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label>
         </div>
-        <button class="btn pri" type="submit">Quero ser chamado</button>
+        <button class="btn" type="submit">Quero ser chamado</button>
       </div>
       <p class="ok" role="status">Recebemos seus dados. Nossa equipe vai falar com você pelo WhatsApp em breve.</p>
     </form>
@@ -480,34 +472,48 @@ form.sent .ok{display:block}form.sent .flds{display:none}
 </section>
 
 <style>
-footer{background:#0b211b;color:#a9bfb4;font-size:14px;padding:48px 0 110px}
-footer .wrap{display:grid;gap:12px}
+footer{background:#0b211b;color:#a9bfb4;font-size:14px;padding:44px 0 120px}
+footer .wrap{display:grid;gap:10px}
 footer b{color:#eef3f0;font-weight:500;font-size:16px}
-footer .note{max-width:70ch;color:#8aa298;margin-top:12px;font-size:13px}
+footer .fine{max-width:72ch;color:#8aa298;margin-top:10px;font-size:13px}
 .fab{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.35);transition:transform .2s}
 .fab:hover{transform:scale(1.06)}
+.bar{display:none}
+@media(max-width:700px){
+  .fab{display:none}
+  .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+  .bar.on{transform:none}
+  .bar .btn{width:100%;min-height:52px;font-size:15px;white-space:nowrap;justify-content:flex-start;gap:14px}
+}
 </style>
 <footer>
   <div class="wrap">
     <b>Dr. Horst Naconecy · Médico oftalmologista · CRM-SP 202529</b>
     <span>Atendimento: Squad Clinic · Rua Banda, 630, Jardim do Mar, São Bernardo do Campo – SP</span>
     <span>WhatsApp: (11) 94000-6460 · Instagram: @dr.horst.oftalmo · Atendimento particular</span>
-    <p class="note">As informações desta página têm caráter informativo e não substituem a consulta médica. A indicação do procedimento depende de avaliação individual.</p>
+    <p class="fine">Modelo 3D: “Eye” por <a href="https://www.artec3d.com/3d-models/eye" target="_blank" rel="noopener">Artec 3D</a>, licença CC BY 3.0. Imagens ilustrativas.</p>
+    <p class="fine">As informações desta página têm caráter informativo e não substituem a consulta médica. A indicação do procedimento depende de avaliação individual.</p>
   </div>
 </footer>
-<a class="fab wa" href="#" aria-label="Falar no WhatsApp: (11) 94000-6460"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2L9 9.5Z"/></svg></a>
+<a class="fab" data-wa href="#" aria-label="Falar no WhatsApp: (11) 94000-6460"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2L9 9.5Z"/></svg></a>
+<div class="bar" id="bar"><a class="btn wa" data-wa href="#"><i class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.2A8 8 0 1 1 20 12Z"/></svg></i>Agendar avaliação pelo WhatsApp</a></div>
 
 <script>
 {
-  const WA = 'https://wa.me/5511940006460?text=' + encodeURIComponent('Olá, vim pelo site e gostaria de agendar uma avaliação com o Dr. Horst.');
-  document.querySelectorAll('a.wa').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
-  const top = document.getElementById('top');
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -10% 0px' });
+  const MSG = {
+    '': 'Olá, vim pelo site e gostaria de agendar uma avaliação com o Dr. Horst.',
+    mim: 'Olá, vim pelo site e gostaria de saber se a blefaroplastia é indicada para o meu caso.',
+    preco: 'Olá, vim pelo site e gostaria de saber as condições para a blefaroplastia com o Dr. Horst.',
+    duvida: 'Olá, vim pelo site e tenho algumas dúvidas sobre a blefaroplastia.'
+  };
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = 'https://wa.me/5511940006460?text=' + encodeURIComponent(MSG[a.dataset.wa] || MSG['']); a.target = '_blank'; a.rel = 'noopener'; });
+  const top = document.getElementById('top'), bar = document.getElementById('bar'), heroCta = document.getElementById('heroCta');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   const steps = document.getElementById('steps');
-  const so = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && steps.style.setProperty('--fill', 1)), { threshold: .4 });
-  so.observe(steps);
-  addEventListener('scroll', () => top.classList.toggle('solid', scrollY > innerHeight * 2.9), { passive: true });
+  new IntersectionObserver(es => es.forEach(e => e.isIntersecting && steps.style.setProperty('--fill', 1)), { threshold: .4 }).observe(steps);
+  new IntersectionObserver(es => bar.classList.toggle('on', !es[0].isIntersecting)).observe(heroCta);
+  const hero = document.getElementById('inicio'); const sol = () => top.classList.toggle('solid', scrollY > hero.offsetHeight - 80); addEventListener('scroll', sol, { passive: true }); sol();
   const form = document.getElementById('form');
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -517,65 +523,65 @@ footer .note{max-width:70ch;color:#8aa298;margin-top:12px;font-size:13px}
 }
 </script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
-<script>{ if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches && !matchMedia('(pointer: coarse)').matches) { const l = new Lenis({ lerp: .085, smoothWheel: true }); const r = t => { l.raf(t); requestAnimationFrame(r); }; requestAnimationFrame(r); document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const id = a.getAttribute('href'); if (id.length > 1 && document.querySelector(id)) { e.preventDefault(); l.scrollTo(id, { offset: -76 }); } })); } }</script>
+<script>{ if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches && !matchMedia('(pointer: coarse)').matches) { const l = new Lenis({ lerp: .09, smoothWheel: true }); const r = t => { l.raf(t); requestAnimationFrame(r); }; requestAnimationFrame(r); document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const id = a.getAttribute('href'); if (id.length > 1 && document.querySelector(id)) { e.preventDefault(); l.scrollTo(id, { offset: -72 }); } })); } }</script>
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.165.0/examples/jsm/"}}</script>
 <script type="module">
-import { createEye } from './eye.js';
-const stage = document.getElementById('stage'), sec = document.getElementById('inicio'), canvas = document.getElementById('eye');
-const heroIn = document.getElementById('heroIn'), cue = document.getElementById('cue'), bar = document.getElementById('loadbar');
+const stage = document.getElementById('stage'), sec = document.getElementById('procedimento'), canvas = document.getElementById('eye'), bar = document.getElementById('loadbar');
 const caps = [...document.querySelectorAll('.cap')].map(el => ({ el: el.querySelector('.cap-in'), from: +el.dataset.from, to: +el.dataset.to }));
 const reduce = matchMedia('(prefers-reduced-motion: reduce)');
 const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
 const mobile = () => innerWidth <= 820;
 const progress = () => { const r = sec.getBoundingClientRect(); return Math.min(1, Math.max(0, -r.top / (r.height - innerHeight))); };
 function overlay(p) {
-  const h = 1 - sm(.05, .13, p);
-  heroIn.style.opacity = h; heroIn.style.transform = `translateY(${(1 - h) * -24}px)`; heroIn.style.filter = h < 1 ? `blur(${(1 - h) * 6}px)` : '';
-  heroIn.style.visibility = h < .01 ? 'hidden' : '';
-  cue.style.opacity = 1 - sm(.01, .05, p);
   for (const c of caps) {
-    const v = sm(c.from, c.from + .05, p) * (1 - sm(c.to - .05, c.to, p));
-    c.el.style.opacity = v; c.el.style.transform = `translateY(${(1 - v) * 18}px)`; c.el.style.filter = v < 1 ? `blur(${(1 - v) * 8}px)` : '';
+    const v = (c.from < 0 ? 1 : sm(c.from, c.from + .04, p)) * (1 - sm(c.to - .04, c.to, p));
+    c.el.style.opacity = v; c.el.style.transform = `translateY(${(1 - v) * 16}px)`; c.el.style.filter = v < 1 ? `blur(${(1 - v) * 8}px)` : '';
   }
 }
-let eye = null;
-try {
-  const low = matchMedia('(pointer: coarse)').matches || (navigator.hardwareConcurrency || 8) <= 4;
-  eye = await createEye(canvas, { lowPower: low, onProgress: f => { bar.style.width = (f * 100) + '%'; } });
-} catch (err) { stage.classList.add('no3d'); console.warn(err); }
-function frame(p, now) {
-  if (!mobile()) { // desktop: olho à direita do texto
+overlay(0);
+let eye = null, started = false;
+// o 3D começa a carregar assim que a página fica ociosa (ou antes, se a pessoa rolar rápido até a seção)
+async function start3d() {
+  if (started) return; started = true;
+  try {
+    const { createEye } = await import('./eye.js');
+    const low = matchMedia('(pointer: coarse)').matches || (navigator.hardwareConcurrency || 8) <= 4;
+    eye = await createEye(canvas, { lowPower: low, onProgress: f => { bar.style.width = (f * 100) + '%'; } });
+    run();
+  } catch (err) { stage.classList.add('no3d'); console.warn(err); addEventListener('scroll', () => overlay(progress()), { passive: true }); }
+}
+new IntersectionObserver((es, ob) => { if (es[0].isIntersecting) { ob.disconnect(); start3d(); } }, { rootMargin: '150% 0px' }).observe(sec);
+const idle = () => (self.requestIdleCallback || (f => setTimeout(f, 300)))(start3d, { timeout: 1500 });
+if (document.readyState === 'complete') idle(); else addEventListener('load', idle, { once: true });
+function frame(p) {
+  if (!mobile()) {
     const W = innerWidth, H = innerHeight, bs = eye.size;
-    const textR = Math.min(W * .58, heroIn.getBoundingClientRect().right + 24), avail = W - textR;
+    const capR = Math.min(W * .56, W > 1240 ? (W - 1200) / 2 + 44 + 470 + 24 : W * .4 + 64);
+    const avail = W - capR;
     const z = Math.max(1 / (.536 * 1.72 * .96), bs.x * W / (avail * .98 * .536 * bs.y * 1.72 * (W / H)));
-    eye.setZoom(z); eye.setFocus((textR + W) / 2 / W, .52);
+    eye.setZoom(z); eye.setFocus((capR + W) / 2 / W, .54);
     return;
   }
-  // celular: no alto durante a abertura; depois abaixo das legendas
-  const H = innerHeight, k = sm(.04, .12, p), head = 76 / H;
-  const heroTop = heroIn.getBoundingClientRect().top / H;
+  const H = innerHeight, ar = innerWidth / H;
   const capEl = caps.find(c => +c.el.style.opacity > .5)?.el || caps[0].el;
-  const capB = Math.min(.62, capEl.getBoundingClientRect().bottom / H);
-  const room = Math.max(.16, heroTop - head), roomS = 1 - capB;
-  const ar = innerWidth / H;
-  const zH = Math.min(3.4, Math.max(1.02 / room, .95 / ar * .8));
-  const zS = Math.min(3, Math.max(1.7 / (.536 * 3.1 * ar), 1.3 / (roomS * .536 * 3.1)));
-  eye.setZoom(zH + (zS - zH) * k);
-  eye.setFocus(.5, ((head + heroTop) / 2) * (1 - k) + ((capB + 1) / 2) * k);
+  const capB = Math.min(.62, capEl.getBoundingClientRect().bottom / H), roomS = 1 - capB;
+  const k = sm(.1, .2, p);
+  const z0 = Math.min(3.4, Math.max(1 / roomS, .95 / ar * .8));
+  const zS = Math.min(3, Math.max(2.2 / (.536 * 3.1 * ar), 1.3 / (roomS * .536 * 3.1)));
+  eye.setZoom(z0 + (zS - z0) * k); eye.setFocus(.5, (capB + 1) / 2);
 }
-if (eye) {
+function run() {
   const layout = () => eye.resize(stage.clientWidth, stage.clientHeight);
   layout(); addEventListener('resize', layout);
   eye.setReduced(reduce.matches); reduce.addEventListener?.('change', e => eye.setReduced(e.matches));
   let lastMove = 0, px = 0, py = 0, visible = true, last = performance.now(), first = true;
   addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; lastMove = performance.now(); px = e.clientX / innerWidth * 2 - 1; py = e.clientY / innerHeight * 2 - 1; }, { passive: true });
-  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) requestAnimationFrame(tick); }).observe(sec);
-  frame(progress(), 0);
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) { last = performance.now(); requestAnimationFrame(tick); } }).observe(sec);
   function tick(now) {
     if (!visible) return;
     const dt = Math.min(.05, (now - last) / 1000); last = now;
     const p = progress();
-    overlay(p); frame(p, now);
+    overlay(p); frame(p);
     const idle = now - lastMove > 2500, t = now / 1000;
     eye.setGaze(idle ? Math.sin(t * .4) * .5 : px, idle ? Math.sin(t * .27) * .3 : py);
     eye.setProgress(p); eye.render(dt);
@@ -583,8 +589,8 @@ if (eye) {
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
-} else { addEventListener('scroll', () => overlay(progress()), { passive: true }); overlay(0); }
+}
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+
 </body>
 </html>
