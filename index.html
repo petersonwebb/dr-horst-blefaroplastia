@@ -689,13 +689,15 @@ function overlay(p) {
     c.el.style.opacity = v; c.el.style.transform = `translateY(${(1 - v) * 16}px)`; c.el.style.filter = v < 1 ? `blur(${(1 - v) * 8}px)` : '';
   }
 }
-overlay(0);
 let eye = null, started = false;
+// enquanto o 3D não chega, os textos já acompanham a rolagem
+overlay(progress());
+const pre = () => eye ? removeEventListener('scroll', pre) : overlay(progress()); addEventListener('scroll', pre, { passive: true });
 // o 3D começa a carregar assim que a página fica ociosa (ou antes, se a pessoa rolar rápido até a seção)
 async function start3d() {
   if (started) return; started = true;
   try {
-    const { createEye } = await import('./eye.js');
+    const { createEye } = await import('./eye.js?v=2');
     const low = matchMedia('(pointer: coarse)').matches || (navigator.hardwareConcurrency || 8) <= 4;
     eye = await createEye(canvas, { lowPower: low, onProgress: f => { bar.style.width = (f * 100) + '%'; } });
     run();
@@ -725,21 +727,27 @@ function run() {
   const layout = () => eye.resize(stage.clientWidth, stage.clientHeight);
   layout(); addEventListener('resize', layout);
   eye.setReduced(reduce.matches); reduce.addEventListener?.('change', e => eye.setReduced(e.matches));
-  let lastMove = 0, px = 0, py = 0, visible = true, last = performance.now(), first = true;
+  let lastMove = -1e9, px = 0, py = 0, near = false, raf = 0, last = 0;
   addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; lastMove = performance.now(); px = e.clientX / innerWidth * 2 - 1; py = e.clientY / innerHeight * 2 - 1; }, { passive: true });
-  new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) { last = performance.now(); requestAnimationFrame(tick); } }).observe(sec);
-  function tick(now) {
-    if (!visible) return;
-    const dt = Math.min(.05, (now - last) / 1000); last = now;
+  function draw(now, dt) {
     const p = progress();
     overlay(p); frame(p);
     const idle = now - lastMove > 2500, t = now / 1000;
     eye.setGaze(idle ? Math.sin(t * .4) * .5 : px, idle ? Math.sin(t * .27) * .3 : py);
     eye.setProgress(p); eye.render(dt);
-    if (first) { stage.classList.add('ready'); first = false; }
-    requestAnimationFrame(tick);
   }
-  requestAnimationFrame(tick);
+  // primeiro desenho feito já, antes de a seção aparecer
+  draw(performance.now(), 0); stage.classList.add('ready');
+  function tick(now) {
+    raf = 0; if (!near) return;
+    const dt = last ? (now - last) / 1000 : 0; last = now;
+    draw(now, dt); raf = requestAnimationFrame(tick);
+  }
+  // começa a animar um pouco antes de entrar na tela, sempre com um único ciclo
+  new IntersectionObserver(es => {
+    near = es[es.length - 1].isIntersecting;
+    if (near && !raf) { last = 0; eye.jump(); raf = requestAnimationFrame(tick); }
+  }, { rootMargin: '40% 0px' }).observe(sec);
 }
 </script>
 

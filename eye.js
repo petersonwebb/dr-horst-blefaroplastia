@@ -45,7 +45,7 @@ export async function createEye(canvas, { lowPower = false, url = './eye.glb', o
   const prep = t => { t.flipY = false; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = renderer.capabilities.getMaxAnisotropy(); return t; };
   mesh.material.map = prep(await texP); mesh.material.needsUpdate = true;
   // no desktop, a textura 4K entra depois, sem segurar a primeira imagem
-  if (!lowPower) new THREE.TextureLoader().loadAsync('./eye-tex-t.webp').then(t => { const o = mesh.material.map; mesh.material.map = prep(t); o.dispose(); }).catch(() => {});
+  if (!lowPower) new THREE.TextureLoader().loadAsync('./eye-tex-t.webp').then(t => { const o = mesh.material.map; renderer.initTexture(prep(t)); mesh.material.map = t; o.dispose(); }).catch(() => {});
   pivot.add(gltf.scene);
   const box = new THREE.Box3().setFromObject(gltf.scene), bc = box.getCenter(new THREE.Vector3()), bs = box.getSize(new THREE.Vector3());
 
@@ -79,11 +79,14 @@ export async function createEye(canvas, { lowPower = false, url = './eye.glb', o
   const cur = { yaw: 0, pitch: 0, dist: 8, tx: 0, ty: 0 };
   function resize(w, h) { st.w = w; st.h = h; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
 
+  let snap = true; // no próximo quadro vai direto à posição certa, sem animar até ela
   function update(dt) {
+    dt = Math.min(.05, Math.max(0, dt || 0)); // nunca negativo: isso fazia o modelo disparar girando
+    const now = snap || st.reduce; snap = false;
     st.t += dt;
-    const k = st.reduce ? 1 : 1 - Math.pow(.02, dt);       // amortecimento geral
-    st.p += (st.tp - st.p) * (st.reduce ? 1 : 1 - Math.pow(.004, dt));
-    st.gx += (st.tgx - st.gx) * (1 - Math.pow(.05, dt)); st.gy += (st.tgy - st.gy) * (1 - Math.pow(.05, dt));
+    const k = now ? 1 : 1 - Math.pow(.02, dt);       // amortecimento geral
+    st.p += (st.tp - st.p) * (now ? 1 : 1 - Math.pow(.004, dt));
+    st.gx += (st.tgx - st.gx) * (now ? 1 : 1 - Math.pow(.05, dt)); st.gy += (st.tgy - st.gy) * (now ? 1 : 1 - Math.pow(.05, dt));
     const p = st.p;
     const a = ease(smooth(.1, .34, p));      // aproximação na pálpebra
     const b = ease(smooth(.42, .66, p));     // giro para o perfil
@@ -110,6 +113,7 @@ export async function createEye(canvas, { lowPower = false, url = './eye.glb', o
     resize, render(dt) { update(dt); renderer.render(scene, camera); },
     setProgress: v => { st.tp = clamp(v); }, setGaze: (x, y) => { st.tgx = x; st.tgy = y; },
     setFocus: (x, y, now) => { st.fx = x; st.fy = y; if (now) { st.cfx = x; st.cfy = y; } }, setZoom: z => { st.zoom = z; }, setReduced: v => { st.reduce = v; },
+    jump() { snap = true; }, get pose() { return { ...cur }; },
     get progress() { return st.p; }, size: bs,
   };
 }
